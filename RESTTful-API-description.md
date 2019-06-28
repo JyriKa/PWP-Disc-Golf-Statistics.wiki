@@ -235,7 +235,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *DGCourseReview API (https://www.dgcoursereview.com/api_docs.php) offers an opportunity to store statistics of disc golf precisely from results to pictures. The API is a hypermedia driven because it uses hypertext. https://www.dgcoursereview.com/ uses this API. This client views for instance upcoming tournaments and course updates.*
+:pencil2: *DGCourseReview API (https://www.dgcoursereview.com/api.php) offers an opportunity to store disc golf statistics precisely. Statistics can be hole's throw count, time and even picture in the pro version. In API:s free version there is a request limit, but in the pro version it is possible to order a suitable request limit. The API have many interesting methods like tournament and shop methods. The API is a hypermedia driven because it uses hypertext. https://www.dgcoursereview.com/ uses this API. This client views for instance upcoming tournaments and course updates. Client also has a forum for disc golf discussions.*
 
 
 
