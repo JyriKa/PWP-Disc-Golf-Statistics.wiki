@@ -146,7 +146,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 :pencil2: *The course information contains a number of holes, the location (country, city and address) and the name of a course.
 The hole information contains a possibly added length of hole, the name of the course and the sequence number of holes.
-The user information consists of a username, a password and an e-mail. ![diagram](https://github.com/JyriKa/PWP-Disc-Golf-Statistics/blob/master/diagram_DL1.PNG)*
+The user information consists of a username, a password and an e-mail. ![diagram](https://github.com/JyriKa/PWP-Disc-Golf-Statistics/blob/master/diagram_dl1.png)*
 
 
 
