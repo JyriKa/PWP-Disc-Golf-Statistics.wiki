@@ -144,9 +144,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *The course information contains a number of holes, the location (country, city and address) and the name of a course.
-The hole information contains a possibly added length of hole, the name of the course and the sequence number of holes.
-The user information consists of a username, a password and an e-mail. ![diagram](https://github.com/JyriKa/PWP-Disc-Golf-Statistics/blob/master/diagram_dl1.png)*
+:pencil2: *The course information contains a number of holes, the location (country, city and address) and the name of a course. The hole information contains a possibly added length of hole, the name of the course and the sequence number of holes. The user information consists of a username, a password and an e-mail. ![diagram](https://github.com/JyriKa/PWP Disc-Golf-Statistics/blob/master/diagram_dl1.png)*
 
 
 
@@ -190,9 +188,11 @@ In this section you can get a maximum of <strong>2 points</strong>
 :pencil2: The API is used on the background of the client that user can save the throws and build up the course from throws. User can view results from tracks and holes later. For example average throws of a specific hole or a specific 
 course can be viewed.
 
-The API is used for the client which helps users to get better at disc golf. The API can recommend the best throw 
-count for the hole. Throw count is chosen to fit for user's skill level. Client recommends where user should specially
-try to  get a lower throw count than before. If user have thrown much over par at some hole many times, the client recommends to play safely.
+The API is used for the client which helps users to get better at disc golf. The API can recommend the best throw count for the hole. Throw count is chosen to fit for user's skill level. Client recommends where user should specially try to get a lower throw count than before. If user have thrown much over par at some hole many times, the client recommends to play safely.
+
+The API can be used for client that saves the throw count automatically. Client can recognize a throw movement by phone's sensors. When client detects a taught movement it starts to count the hole's throw count. All throws from hole are saved to point until user set the hole to be ended. User can also teach client to detect when he takes disc from basket and it ends the counting from the hole.
+
+Client saves how much user uses time averaging for throw and measures by it how much time user have spent at different courses. Measuring is done by data collected using API. Client recommends user to go to disc golf when it fits on calendar.
 
 
 
