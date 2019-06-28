@@ -241,7 +241,7 @@ The API is a hypermedia driven because it uses hypertext. https://www.dgcoursere
 
 
 ## Resources allocation
-|**Task** | **Student**|**Estimated time**|
+|**DL1** | **Jyri**|**6h**|
 |:---: |:---:|:---:|
 |||| 
 |||| 
