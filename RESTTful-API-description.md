@@ -192,8 +192,7 @@ course can be viewed.
 
 The API is used for the client which helps users to get better at disc golf. The API can recommend the best throw 
 count for the hole. Throw count is chosen to fit for user's skill level. Client recommends where user should specially
-try to  get a lower throw count than before. If user have thrown much over par at some hole many times, the client recommends to 
-play safely.*
+try to  get a lower throw count than before. If user have thrown much over par at some hole many times, the client recommends to play safely.*
 
 
 
