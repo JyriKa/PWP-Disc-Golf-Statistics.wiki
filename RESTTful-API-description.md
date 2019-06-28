@@ -187,7 +187,8 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 
 
-:pencil2: *Client1:
+:pencil2: *
+Client1:
 The API is used on the background of the client that user can save the throws and build up the course from throws.
 User can view results from tracks and holes later. For example average throws of a specific hole or a specific 
 course can be viewed.
