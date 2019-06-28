@@ -243,7 +243,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 |**Task** | **Student**|**Estimated time**|
 |:---: |:---:|:---:|
 |DL1|Jyri|6h| 
-|||| 
+|additions|Jyri|2h| 
 |||| 
 |||| 
 |||| 
