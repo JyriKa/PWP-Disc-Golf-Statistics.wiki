@@ -91,7 +91,12 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: *Disc-Golf-Statistics API offers functions to store disc golf results. The results are saved as throws of
+hole. Holes are saved to a specific course. This structure is simple which makes saving and viewing results
+easy. The API makes following result easier than before and compared to traditional paper scorecards it is a
+much more efficient way. Clients using this API can collect data of throws for many kind of comparisons
+like what is the best and the worst result from one track. This kind of comparison makes it possible for 
+instance to build a client which helps the user to get better on disc golf.*
 
 ## Main concepts and relations
 ---
@@ -139,7 +144,9 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+:pencil2: *The course information contains a number of holes, the location (country, city and address) and the name of a course.
+The hole information contains a possibly added length of hole, the name of the course and the sequence number of holes.
+The user information consists of a username, a password and an e-mail.*
 
 
 
@@ -180,7 +187,16 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *Client1:
+The API is used on the background of the client that user can save the throws and build up the course from throws.
+User can view results from tracks and holes later. For example average throws of a specific hole or a specific 
+course can be viewed.
+
+Client2:
+The API is used for the client which helps users to get better at disc golf. The API can recommend the best throw 
+count for the hole. Throw count is chosen to fit for user's skill level. Client recommends where user should specially
+try to  get a lower throw count than before. If user have thrown much over par at some hole many times, the client recommends to 
+play safely.*
 
 
 
@@ -223,7 +239,8 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *DGCourseReview API offers an opportunity to store statistics of disc golf precisely from results to pictures.
+The API is a hypermedia driven because it uses hypertext. https://www.dgcoursereview.com/ uses this API.*
 
 
 
